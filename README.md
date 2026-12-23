@@ -18,4 +18,4 @@ node main.ts
 
 This writes the entry line to `/output/entry.txt`.
 
-Bounty: https://make.fun/bounty/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b
+Bounty: [https://make.fun/bounty/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b](https://make.fun/bounty/u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b)
